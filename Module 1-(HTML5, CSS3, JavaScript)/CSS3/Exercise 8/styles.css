@@ -1,0 +1,17 @@
+.eventCard {
+    border: 2px solid blue;
+    padding: 15px;
+    margin: 20px;
+}
+
+input:focus {
+    outline: 3px solid red;
+}
+
+.hidden {
+    visibility: hidden;
+}
+
+.none {
+    display: none;
+}

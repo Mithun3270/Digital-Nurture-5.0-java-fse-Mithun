@@ -1,0 +1,20 @@
+body {
+    background-color: rgba(173, 216, 230, 0.8);
+    background-image: url("images/city_background.jpg");
+    background-size: cover;
+}
+
+h1 {
+    color: #003366;
+    text-align: center;
+}
+
+h2 {
+    background: linear-gradient(to right, blue, lightblue);
+    color: white;
+    padding: 10px;
+}
+
+p {
+    color: #222222;
+}

@@ -1,0 +1,29 @@
+a:link {
+    color: blue;
+}
+
+a:visited {
+    color: purple;
+}
+
+a:hover {
+    color: red;
+}
+
+a:active {
+    color: green;
+}
+
+.nav {
+    list-style-type: none;
+}
+
+.events {
+    list-style-type: square;
+    list-style-position: inside;
+}
+
+li {
+    margin: 10px;
+    padding: 5px;
+}

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Feedback With Event Handling</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+
+        .container {
+            width: 500px;
+            margin: auto;
+            padding: 20px;
+            border: 2px solid blue;
+            border-radius: 10px;
+        }
+
+        input, select, textarea, button {
+            width: 100%;
+            padding: 8px;
+            margin-top: 8px;
+            margin-bottom: 12px;
+        }
+
+        img {
+            width: 200px;
+            height: 150px;
+            cursor: pointer;
+        }
+
+        #fee {
+            color: blue;
+            font-weight: bold;
+        }
+
+        #charCount {
+            color: green;
+            font-weight: bold;
+        }
+    </style>
+
+    <script>
+        function validatePhone() {
+            let phone = document.getElementById("phone").value;
+
+            if (phone.length !== 10 || isNaN(phone)) {
+                alert("Enter a valid 10-digit phone number");
+            }
+        }
+
+        function showFee() {
+            let event = document.getElementById("eventType").value;
+            let fee = document.getElementById("fee");
+
+            if (event === "Tree Plantation")
+                fee.innerHTML = "Event Fee: ₹100";
+            else if (event === "Health Camp")
+                fee.innerHTML = "Event Fee: ₹200";
+            else if (event === "Sports Meet")
+                fee.innerHTML = "Event Fee: ₹300";
+            else if (event === "Cultural Program")
+                fee.innerHTML = "Event Fee: ₹250";
+            else
+                fee.innerHTML = "";
+        }
+
+        function confirmSubmission() {
+            alert("Feedback Submitted Successfully!");
+        }
+
+        function enlargeImage(img) {
+            img.style.width = "400px";
+            img.style.height = "300px";
+        }
+
+        function countCharacters() {
+            let text = document.getElementById("feedback").value;
+            document.getElementById("charCount").innerHTML =
+                "Character Count: " + text.length;
+        }
+    </script>
+</head>
+<body>
+
+    <div class="container">
+
+        <h2>Event Feedback Form</h2>
+
+        <label>Phone Number</label>
+        <input type="text"
+               id="phone"
+               onblur="validatePhone()"
+               placeholder="Enter phone number">
+
+        <label>Select Event</label>
+        <select id="eventType" onchange="showFee()">
+            <option value="">Choose Event</option>
+            <option>Tree Plantation</option>
+            <option>Health Camp</option>
+            <option>Sports Meet</option>
+            <option>Cultural Program</option>
+        </select>
+
+        <p id="fee"></p>
+
+        <label>Feedback</label>
+        <textarea id="feedback"
+                  rows="5"
+                  onkeyup="countCharacters()"
+                  placeholder="Enter your feedback"></textarea>
+
+        <p id="charCount">Character Count: 0</p>
+
+        <img src="images/cultural_program.jpg"
+             alt="Community Event"
+             ondblclick="enlargeImage(this)">
+
+        <br><br>
+
+        <button onclick="confirmSubmission()">
+            Submit Feedback
+        </button>
+
+    </div>
+
+</body>
+</html>

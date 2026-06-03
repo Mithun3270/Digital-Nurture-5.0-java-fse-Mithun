@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video Invite</title>
+
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial;
+        }
+
+        video {
+            border: 2px solid blue;
+        }
+
+        #msg {
+            color: green;
+            font-weight: bold;
+        }
+    </style>
+
+    <script>
+        function readyVideo() {
+            document.getElementById("msg").innerHTML =
+                "Video ready to play";
+        }
+
+        window.onbeforeunload = function () {
+            return "Are you sure you want to leave this page?";
+        };
+    </script>
+</head>
+<body>
+
+    <h2>Community Event Promo Video</h2>
+
+    <video width="400" controls oncanplay="readyVideo()">
+        <source src="videos/event_promo.mp4" type="video/mp4">
+    </video>
+
+    <p id="msg"></p>
+
+</body>
+</html>

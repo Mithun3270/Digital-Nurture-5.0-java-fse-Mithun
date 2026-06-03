@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<select id="event" onchange="save()">
+    <option>Tree Plantation</option>
+    <option>Health Camp</option>
+    <option>Sports Meet</option>
+</select>
+
+<button onclick="clearData()">Clear Preferences</button>
+
+<script>
+function save() {
+    localStorage.setItem("event", event.value);
+}
+
+event.value = localStorage.getItem("event");
+
+function clearData() {
+    localStorage.clear();
+    sessionStorage.clear();
+    event.value = "";
+}
+</script>
+
+</body>
+</html>

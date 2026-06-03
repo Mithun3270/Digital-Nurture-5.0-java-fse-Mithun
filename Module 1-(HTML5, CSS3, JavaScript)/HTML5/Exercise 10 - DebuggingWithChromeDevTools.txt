@@ -1,0 +1,13 @@
+1. Open the HTML page in Chrome.
+
+2. Right-click and select Inspect.
+
+3. Use the Elements tab to modify styles and test changes.
+
+4. Open the Console tab and view messages from JavaScript.
+
+5. Open Sources tab and add breakpoints in JavaScript.
+
+6. Reload the page and inspect variable values step by step.
+
+7. Fix any layout or script errors found.

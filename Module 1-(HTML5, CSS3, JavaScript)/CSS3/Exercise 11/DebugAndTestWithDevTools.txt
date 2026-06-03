@@ -1,0 +1,22 @@
+1. Open the HTML page in Google Chrome.
+
+2. Press F12 or Right Click → Inspect.
+
+3. Click the Device Toolbar icon (Ctrl + Shift + M).
+
+4. Select different devices such as:
+   - iPhone SE
+   - iPad Air
+   - Galaxy S20
+
+5. Check how the page layout changes on different screen sizes.
+
+6. Select any element and view its CSS in the Styles panel.
+
+7. Change CSS values live and observe the changes.
+
+8. Open the Network tab.
+
+9. Reload the page (F5).
+
+10. Verify that styles.css is loaded successfully with Status 200.

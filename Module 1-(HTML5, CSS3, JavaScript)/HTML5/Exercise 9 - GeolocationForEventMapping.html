@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<button onclick="findLocation()">Find Nearby Events</button>
+
+<p id="result"></p>
+
+<script>
+function findLocation() {
+    navigator.geolocation.getCurrentPosition(
+        p => result.innerHTML = p.coords.latitude + ", " + p.coords.longitude,
+        e => result.innerHTML = "Location Access Denied or Timed Out",
+        { enableHighAccuracy: true, timeout: 5000 }
+    );
+}
+</script>
+
+</body>
+</html>
